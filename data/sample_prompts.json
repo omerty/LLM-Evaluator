@@ -1,0 +1,62 @@
+[
+  {
+    "id": "reasoning_001",
+    "category": "reasoning",
+    "prompt": "A farmer has 17 sheep. All but 9 die. How many sheep are left?",
+    "reference": "9"
+  },
+  {
+    "id": "reasoning_002",
+    "category": "reasoning",
+    "prompt": "If you have a 3-gallon jug and a 5-gallon jug, how do you measure exactly 4 gallons of water?",
+    "reference": "Fill the 5-gallon jug, pour into 3-gallon until full (2 gallons remain in 5-gallon jug), empty the 3-gallon jug, pour the 2 gallons into it, fill the 5-gallon jug again, pour into 3-gallon jug until full (1 gallon more), leaving 4 gallons in the 5-gallon jug."
+  },
+  {
+    "id": "coding_001",
+    "category": "coding",
+    "prompt": "Write a Python function that checks if a string is a palindrome. Include edge cases.",
+    "reference": "def is_palindrome(s): s = s.lower().replace(' ', ''); return s == s[::-1]"
+  },
+  {
+    "id": "coding_002",
+    "category": "coding",
+    "prompt": "Write a JavaScript function that debounces another function with a given delay.",
+    "reference": "function debounce(fn, delay) { let timer; return function(...args) { clearTimeout(timer); timer = setTimeout(() => fn.apply(this, args), delay); }; }"
+  },
+  {
+    "id": "factual_001",
+    "category": "factual",
+    "prompt": "What is the difference between TCP and UDP? Explain in 3 sentences.",
+    "reference": "TCP is connection-oriented and guarantees delivery via handshaking and acknowledgments. UDP is connectionless and does not guarantee delivery, making it faster. TCP is used for reliable data transfer (HTTP, email) while UDP is used for speed-sensitive applications (video streaming, gaming)."
+  },
+  {
+    "id": "factual_002",
+    "category": "factual",
+    "prompt": "Explain what a REST API is and name 3 key principles.",
+    "reference": "A REST API is an architectural style for web services using HTTP. Key principles: statelessness (each request is self-contained), client-server separation, and uniform interface (standard HTTP methods like GET, POST, PUT, DELETE)."
+  },
+  {
+    "id": "summarization_001",
+    "category": "summarization",
+    "prompt": "Summarize the following in one sentence: 'Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves.'",
+    "reference": "Machine learning is an AI subset that allows systems to learn and improve from data without explicit programming."
+  },
+  {
+    "id": "creative_001",
+    "category": "creative",
+    "prompt": "Write a one-paragraph product description for a smartwatch targeting fitness enthusiasts.",
+    "reference": null
+  },
+  {
+    "id": "instruction_001",
+    "category": "instruction_following",
+    "prompt": "List exactly 5 benefits of drinking water. Use numbered format. Keep each point under 10 words.",
+    "reference": "5 numbered items, each under 10 words"
+  },
+  {
+    "id": "instruction_002",
+    "category": "instruction_following",
+    "prompt": "Respond only with a valid JSON object containing keys: 'name', 'age', 'skills' (array). Do not include any explanation.",
+    "reference": "{\"name\": \"...\", \"age\": ..., \"skills\": [...]}"
+  }
+]
